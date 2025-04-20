@@ -1,0 +1,7 @@
+ test_device: testdevice@0 {
+        compatible = "example,testdevice";
+        reg = <0x4804C000 0x200>; /* Base address and memory size */
+        interrupts = <0 30 0>; /* Interrupt number, type */
+        interrupt-parent = <&gic>;
+    };
+

@@ -1,0 +1,23 @@
+multi_function_device {
+        compatible = "example,multifunction";
+        reg = <0x00 0x10000>; // Base address and size
+        interrupts = <0 20 0>,  // SPI 20, level triggered
+                 <0 21 0>,  // SPI 21, level triggered
+                 <0 22 0>;  // SPI 22, level triggered
+        interrupt-parent = <&gic>;
+        audio {
+            compatible = "example,audio";
+            audio-interrupt = <0 20 0>;
+        };
+
+        network {
+            compatible = "example,network";
+            net-interrupt = <0 21 0>;
+        };
+
+        usb {
+            compatible = "example,usb";
+            usb-interrupt = <0 22 0>;
+        };
+    };
+

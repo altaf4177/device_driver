@@ -1,0 +1,6 @@
+test_led: led {
+        compatible = "example,testled";
+        led-gpio = <&gpio1 22 GPIO_ACTIVE_HIGH>; // GPIO1, pin 22
+        status = "okay";
+    };
+

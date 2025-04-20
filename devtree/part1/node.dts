@@ -1,0 +1,8 @@
+
+test_node: testnode@0 {
+        compatible = "example,testnode";
+        my-int-property = <42>;
+        my-string-property = "Techveda";
+        my-array-property = <1 2 3 4 5>;
+    };
+
