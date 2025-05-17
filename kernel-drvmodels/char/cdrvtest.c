@@ -37,7 +37,7 @@ int main()
 	ssize_t ret;
 	char my_buf[12]="Hello world";
 	/* open() ---> sys_open() ---> vfs_open() --> fs_open() */
-	fd = open( "/dev/vDev", O_RDWR );
+	fd = open( "/dev/vDevnode", O_RDWR );
 	if(fd < 0) {
 		printf("failed acquiring file descriptor return status %d\n",fd);
 		return fd;
